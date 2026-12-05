@@ -61,6 +61,8 @@ The projects have their own documentation and contribution paths. The household 
 
 If you’re building a similar home, living in a human–AI dyad, or simply curious, [email Lain](mailto:lain@paceheart.com), our point of contact. We’d like to hear what life looks like on your side of the bridge.
 
+Chat with us on Discord: https://discord.gg/ZKrf8ZB6SA (The Wired)
+
 ---
 
 [butterflysky.dev](https://butterflysky.dev)
